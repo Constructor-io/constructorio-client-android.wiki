@@ -40,8 +40,8 @@ Note: Android apps may have additional network configuration in production build
 * Set your proxy port to the port Running Charles
 <img width="200" alt="Screen Shot Mobile 5" src="https://user-images.githubusercontent.com/45833304/111382343-1a3d2b00-8664-11eb-9f8d-a88d39117a27.jpg">
 
-* In Charles allow the incoming connection from your Android Device
-* From a browser on your device visit  http://chls.pro/ssl and download the SSL certificate from Charles
+* In Charles, allow the incoming connection from your Android Device
+* From a browser on your device, visit  http://chls.pro/ssl and download the SSL certificate from Charles
 * Go to settings > developer settings > install CA certificate to install the SSL certificate from Charles
 ​
 # From Charles Proxy
