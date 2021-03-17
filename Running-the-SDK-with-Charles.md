@@ -1,10 +1,12 @@
-# Monitor Constructor's SDK through Charles Proxy
+# Debugging Constructor's SDK with Charles Proxy
 ​
 Constructor's SDK communicates with Constructor's servers using HTTPS requests.  This tutorial will allow you to spy on requests and responses to validate that tracking events and requests for results work as expected.  
 ​
 Your computer and your test device will need to be on the same WiFi network for this to work.  We will be proxying traffic from your device to Constructor's servers through your computer so that we can view the requests and responses in plain text.
-​
-Make sure that you are connected to whatever VPN you need to be connected to in order to access other domains outside of Constructor (i.e http://staging.yourdomain.com)
+
+Make sure that you are connected to whatever VPN you need to be connected to in order to access other domains outside of Constructor i.e (http://staging.yourdomain.com)
+
+Note: Android apps may have additional network configuration in production builds to make this work.
 ​
 # Install and start Charles Proxy
 * Install Charles proxy from https://www.charlesproxy.com/
