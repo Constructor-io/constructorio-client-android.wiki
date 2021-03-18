@@ -47,10 +47,16 @@ Note: Android apps may have additional network configuration in production build
 # From Charles Proxy
 * Clear existing traffic
 * Toggle to sequence instead of structure
+<img width="600" alt="Screen Shot 2021-03-16 at 2 51 56 PM" src="https://user-images.githubusercontent.com/45833304/111703944-9fa71380-87fb-11eb-92de-c7d9dd4f868c.png">
+
+
 * Filter traffic on cnstrc.com
 * Snoop on HTTPS traffic
+* Trigger events/requests within the app
 * Make sure that you can see both requests and responses (responses will be in plain text if the SSL certificate installed correctly)
+<img width="600" alt="Screen Shot 2021-03-18 at 2 51 50 PM" src="https://user-images.githubusercontent.com/45833304/111703770-58208780-87fb-11eb-8bcc-398723399b1d.png">
 ​
+
 ​
 # When you are done
 * Remove the proxy setting on your device
