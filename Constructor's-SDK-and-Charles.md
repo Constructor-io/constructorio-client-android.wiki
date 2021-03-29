@@ -22,7 +22,7 @@ Note: Android apps may have additional network configuration in production build
 ​
 
 # Get the IP Address and port to send traffic from your device through your computer
-* Option + click on the WiFi symbol on macOS to get your local IP Address (192.168.x.x)
+* Option + click on the WiFi symbol on macOS to get your device's local IP Address (192.168.x.x)
 * Go to Proxy / Proxy Settings > to discover the port to connect your device to (8888)
 <kbd>
 <img width="600" alt="Screen Shot 2021-03-16 at 2 08 26 PM" src="https://user-images.githubusercontent.com/45833304/111381642-355b6b00-8663-11eb-926b-bd1d929063c7.png">
@@ -55,8 +55,8 @@ Note: Android apps may have additional network configuration in production build
 </kbd>
 <br/><br/>
 
-* Set your proxy hostname to your local IP Address
-* Set your proxy port to the port Running Charles
+* Set your proxy hostname to the IP Address of the device that has Charles running (192.168.x.x)
+* Set your proxy port to the port that Charles is running on (8888)
 <kbd>
 <img width="200" alt="Screen Shot Mobile 5" src="https://user-images.githubusercontent.com/45833304/111382343-1a3d2b00-8664-11eb-9f8d-a88d39117a27.jpg">
 </kbd>
@@ -64,7 +64,8 @@ Note: Android apps may have additional network configuration in production build
 
 * In Charles, allow the incoming connection from your Android Device
 * From a browser on your device, visit  http://chls.pro/ssl and download the SSL certificate from Charles
-* Go to settings > developer settings > install CA certificate to install the SSL certificate from Charles
+* Go to Settings > Security > Scroll down and click on Advanced > Encryption & credentials > Install a certificate > CA certificate > Install anyway 
+* Find the file and click on it to install
 ​
 # From Charles Proxy
 * Clear existing traffic
