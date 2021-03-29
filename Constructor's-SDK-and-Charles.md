@@ -65,7 +65,7 @@ Note: Android apps may have additional network configuration in production build
 * In Charles, allow the incoming connection from your Android Device
 * From a browser on your device, visit  http://chls.pro/ssl and download the SSL certificate from Charles
 * Go to Settings > Security > Scroll down and click on Advanced > Encryption & credentials > Install a certificate > CA certificate > Install anyway 
-* Find the file and click on it to install
+* Find the file and click on it to install (It should be located in the Downloads folder. Click on the hamburger menu on the top left to access it)
 ​
 # From Charles Proxy
 * Clear existing traffic
