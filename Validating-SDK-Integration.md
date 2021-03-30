@@ -2,7 +2,7 @@
 
 Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
-| Expectation | URL/Query String Parameters | Required |
+| Expectation | URL Parameters | Required |
 |-|-|-|
 | We should see the expected hostname  | defaults to `ac.cnstrc.com`| yes |
 | We should see the expected API key | `key` in query string | yes |
@@ -15,8 +15,8 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
 | Expectation | Details | Requirement##  |
 |-|-|-|
-| We should see a user identifier for personalization when logged in | `ui` query string parameter | should be present |
-| We should not see a user identifier for personalization when logged out | `ui` query string parameter | should be missing |
+| We should see a user identifier for personalization when logged in | `ui` in querystring | should be present |
+| We should not see a user identifier for personalization when logged out | `ui` in querystring | should be missing |
 
 ### Validate Input Focus
 
