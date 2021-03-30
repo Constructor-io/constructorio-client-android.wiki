@@ -9,7 +9,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 | We should see segments to target search redirects | `us` in query string | highly suggested 
 | We should see test name and test cells | `ef-testname=testcell` in query string | if A/B testing |
 
-## Logging and Logging out
+## User States and Personalization
 
 Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
