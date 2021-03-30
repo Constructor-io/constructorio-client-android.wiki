@@ -6,7 +6,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 |-|-|-|
 | We should see the expected hostname  | defaults to `ac.cnstrc.com`| yes |
 | We should see the expected API key | `key` query string parameter | yes |
-| We should see user segments to target search redirect behaviors | `us` query string parameter | highly suggested 
+| We should see segments to target search redirect behaviors | `us` query string parameter | highly suggested 
 | We should see test name and test cells | `ef-testname=testcell` query string parameter | if running an A/B test |
 
 ## Logged in Personalization
