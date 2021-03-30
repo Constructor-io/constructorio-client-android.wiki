@@ -1,5 +1,10 @@
+## 
+
+First setup Charles
+
 ## SDK Configuration:
 
+Little not on 
 Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
 | Expectation | URL Parameters | Required |
