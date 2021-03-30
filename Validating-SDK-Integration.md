@@ -13,10 +13,10 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
 Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
-| Expectation | Details | Requirement##  |
+| Expectation | Details | Requirement  |
 |-|-|-|
-| We should see a user identifier for personalization when logged in | `ui` in querystring | should be present |
-| We should not see a user identifier for personalization when logged out | `ui` in querystring | should be missing |
+| We should see a user identifier for personalization when logged in | `ui` in query string | should be present |
+| We should not see a user identifier for personalization when logged out | `ui` in query string | should be missing |
 
 ### Validate Input Focus
 
