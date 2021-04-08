@@ -33,7 +33,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 
 > * We should see the 'autocomplete select' event fire when selecting a suggestion in the autocomplete
 >   * `https://ac.cnstrc.com/autocomplete/[term]/select`
-> * We should see a network event containing the search term (`original_query` query string parameters)
+> * We should see a network event containing the term from the search bar (`original_query` query string parameters)
 
 # Validate Submitting a Search
 
