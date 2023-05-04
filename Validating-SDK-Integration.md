@@ -112,6 +112,17 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
  * We should see the 'purchase' event fire when making a purchase
    * `https://ac.cnstrc.com/v2/behavioral_action/purchase`
  * We should see a network event containing: 
-   * items being purchased (`items` request payload)
    * total cost (`revenue` request payload)
    * order id (`order_id` request payload)
+   * items being purchased (`items` request payload)
+<pre> items: [
+           { 
+             item_id: '6501SB', // Required - Product ID 
+             variation_id: '387758'. // Optional - Variation ID
+           },
+           {
+             item_id: 'SB82',
+             variation_id: '386874',
+           },
+           . . .
+         ] </pre>
