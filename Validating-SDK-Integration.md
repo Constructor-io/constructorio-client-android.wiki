@@ -118,7 +118,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Purchase
 
  * We should see the 'purchase' event fire when making a purchase
-   [trackPurchase](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-purchase.html)
+   * [trackPurchase](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-purchase.html)
    * `https://ac.cnstrc.com/v2/behavioral_action/purchase`
  * We should see a network event containing: 
    * total cost (`revenue` request payload)
