@@ -21,6 +21,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Input Focus
 
  * We should see the 'focus' event fire whenever focusing in on the search bar 
+   * [trackInputFocus](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-input-focus.html)
    * `https://ac.cnstrc.com/behavior?...&action=focus`
  * We should see a network event containing:
    * text within the search bar (`term` query string parameters)
@@ -31,6 +32,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Selecting a Autocomplete Suggestion
 
  * We should see the 'autocomplete select' event fire when selecting a suggestion in the autocomplete
+   * [trackAutocompleteSelect](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-autocomplete-select.html)
    * `https://ac.cnstrc.com/autocomplete/[term]/select`
  * We should see a network event containing:
    * term from the search bar (`original_query` query string parameters)
@@ -41,6 +43,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Submitting a Search
 
  * We should see the search submit event fire when submitting a search term
+   * [trackSearchSubmit](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-search-submit.html)
    * `https://ac.cnstrc.com/autocomplete/[term]/search`
  * We should see a network event containing:
    * search term (`original_query` query string parameters)
@@ -51,6 +54,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Search Result Loaded
 
  * We should see the 'search result loaded' event fire when landing on a search page
+   * [trackSearchResultsLoaded](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-search-results-loaded.html)
    * `https://ac.cnstrc.com/behavior?...&action=search-results`
  * We should see a network event containing:
    * search term (`term` query string parameters)
@@ -62,6 +66,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Search Result Clicked
 
  * We should see the 'search result click' event fire clicking on a item on a search page
+   * [trackSearchResultClick](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-search-result-click.html)
    * `https://ac.cnstrc.com/autocomplete/[term]/click_through`
  * We should see a network event containing:
    * item's name (`name` query string parameters)
@@ -73,6 +78,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Browse Result Loaded
 
  * We should see the 'browse result loaded' event fire when landing on a browse page
+   * [trackBrowseResultsLoaded](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-browse-results-loaded.html)
    * `https://ac.cnstrc.com/v2/behavioral_action/browse_result_load`
  * We should see a network event containing:
    * event's filter name (`filter_name` request payload)
@@ -85,6 +91,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Browse Result Clicked
 
  * We should see the 'browse result click' event fire when clicking on a item on a browse page
+   * [trackBrowseResultClick](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-browse-result-click.html)
    * `https://ac.cnstrc.com/v2/behavioral_action/browse_result_click`
  * We should see a network event containing:
    * event's filter name (`filter_name` request payload)
@@ -98,6 +105,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Add to Cart
 
  * We should see the 'conversion' event fire when adding an item to the cart
+   * [trackConversion](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-conversion.html)
    * `https://ac.cnstrc.com/autocomplete/[term]/conversion`
  * We should see a network event containing:
    * item's name (`name` query string parameters)
@@ -110,6 +118,7 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 # Validate Purchase
 
  * We should see the 'purchase' event fire when making a purchase
+   [trackPurchase](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-purchase.html)
    * `https://ac.cnstrc.com/v2/behavioral_action/purchase`
  * We should see a network event containing: 
    * total cost (`revenue` request payload)
