@@ -102,6 +102,30 @@ Check an input focus event (`https://ac.cnstrc.com/behavior?...&action=focus`)
 <img width="1000" alt="Screen Shot 2021-04-14 at 5 11 47 PM" src="https://user-images.githubusercontent.com/45833304/114898867-5977ac80-9dc7-11eb-9579-3acc789ae9c2.png">
 </kbd>
 
+# Validate Recommendation Result View
+
+ * We should see the 'recommendation result view' event fire when the user scrolls past a recommendation carousel/pod.
+   * [trackRecommendationsResultsView](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-recommendation-results-view.html)
+   * `https://ac.cnstrc.com/v2/behavioral_action/recommendation_result_view`
+ * We should see a network event containing:
+   * event's pod id (`pod_id` request payload)
+   * number of results viewed (`num_results_viewed` request payload)
+<kbd>
+<img width="1000" alt="Screenshot 2024-02-08 at 10 46 01 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/6c23a56d-b9f9-4d8d-a6bc-7228a2ec2414">
+</kbd>
+
+# Validate Recommendations Result Clicked
+
+ * We should see the 'recommendations result click' event fire when clicking on a recommendation item.
+   * [trackRecommendationResultClick](https://constructor-io.github.io/constructorio-client-android/library/io.constructor.core/-constructor-io/track-recommendation-result-click.html)
+   * `https://ac.cnstrc.com/v2/behavioral_action/recommendation_result_click`
+ * We should see a network event containing:
+   * event's pod id (`pod_id` request payload)
+   * item's id (`item_id` request payload)
+<kbd>
+<img width="1000" alt="Screenshot 2024-02-08 at 10 39 45 PM" src="https://github.com/Constructor-io/constructorio-client-swift/assets/57369888/00d1db06-0bff-4663-81ef-8cd90f0ff026">
+</kbd>
+
 # Validate Add to Cart
 
  * We should see the 'conversion' event fire when adding an item to the cart
